@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://piyush-dhayma.github.io/Evolution",
+  "homepage": "https://piyush-dhayma.github.io/evolution-car",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
